@@ -1,0 +1,19 @@
+[project]
+name = "lobster-download"
+version = "0.1.0"
+description = "CLI tools for downloading LOBSTER limit order book data and fetching S&P 500 constituent lists from WRDS"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Leif" }]
+
+dependencies = [
+    "pandas>=2.2.3",
+    "requests>=2.32.5",
+]
+
+[project.optional-dependencies]
+wrds = ["wrds>=3.5.0"]
+
+[project.urls]
+Repository = "https://github.com/YOUR_USERNAME/lobster-download"
